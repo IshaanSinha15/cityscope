@@ -1,0 +1,32 @@
+package com.cityscope.cityscope.enums;
+
+public enum PlaceCategory {
+    CAFE,
+    RESTAURANT,
+    BAKERY,
+    HOSPITAL,
+    CLINIC,
+    PHARMACY,
+    SCHOOL,
+    COLLEGE,
+    LIBRARY,
+    PUBLIC_TOILET,
+    ATM,
+    DRINKING_WATER,
+    TRANSIT,
+    BUS_STOP,
+    METRO_STATION,
+    RAILWAY_STATION,
+    PARK,
+    PLAYGROUND,
+    GYM,
+    POLICE_STATION,
+    FIRE_STATION,
+    SUPERMARKET,
+    GROCERY,
+    SHOPPING_CENTRE,
+    APARTMENT_COMPLEX,
+    PARKING,
+    PEDESTRIAN_FACILITY,
+    OTHER
+}
